@@ -1,0 +1,11 @@
+Magnesium meta-analysis structural application (boundary-robust V2)
+Master seed: 20260830
+Primary alpha: 0.05
+Calibration replicates per candidate/stage: 2000
+Structural-stability replicates per stage: 5000
+Data: embedded copy of metadat::dat.li2007 (22 randomized trials)
+Primary contrast: before ISIS-4 (21 trials) versus including ISIS-4 (22 trials)
+Working model: yi ~ N(mu, vi + tau^2), conditioning on vi
+Structural states: N, A, H, F
+Primary threshold: least-favourable common restricted-bootstrap critical value
+Hellinger convention: H^2 = 2(1-rho), with normalized product affinity across studies

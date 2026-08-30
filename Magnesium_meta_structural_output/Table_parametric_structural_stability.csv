@@ -1,0 +1,9 @@
+"analysis","state","state_name","frequency","success","failed"
+"Before ISIS-4 (21 trials)","N","Null",0.0016,5000,0
+"Before ISIS-4 (21 trials)","A","Average effect only",0.5296,5000,0
+"Before ISIS-4 (21 trials)","H","Heterogeneity only",0.0576,5000,0
+"Before ISIS-4 (21 trials)","F","Average effect + heterogeneity",0.4112,5000,0
+"Including ISIS-4 (22 trials)","N","Null",0,5000,0
+"Including ISIS-4 (22 trials)","A","Average effect only",0.139,5000,0
+"Including ISIS-4 (22 trials)","H","Heterogeneity only",0.1278,5000,0
+"Including ISIS-4 (22 trials)","F","Average effect + heterogeneity",0.7332,5000,0
